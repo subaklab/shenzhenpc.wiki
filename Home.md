@@ -8,7 +8,7 @@
 # 단점 : 
  * upload 불편함
  * breadboard 구성 (레귤레이터, 캐페시터 달아야 할지)
-
+ * 설명자료 상세히 만들어야 함
 # 워크샵
  * Embedded C
  * Embedded Unittest
